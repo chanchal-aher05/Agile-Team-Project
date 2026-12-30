@@ -1,0 +1,28 @@
+# Smart Route Optimizer
+
+## Project Description
+Smart Route Optimizer is a web-based application that finds the shortest route between cities using mathematical algorithms.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Leaflet.js
+
+## Algorithm
+Depth First Search (DFS)
+
+## Cities
+- Pune
+- Mumbai
+- Nashik
+- Ahilyanagar
+
+## Features
+- Find shortest route
+- Calculate distance
+- Display route on map
+- Show route details
+
+## Project Objective
+To find the shortest path between two cities using mathematics and graph algorithms.
